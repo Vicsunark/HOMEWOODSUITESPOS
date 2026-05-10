@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HOMEWOODSUITESPOS")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+43326b3aa1240216f17281a93f3327e0f9aa3faa")]
 [assembly: System.Reflection.AssemblyProductAttribute("HOMEWOODSUITESPOS")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HOMEWOODSUITESPOS")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
